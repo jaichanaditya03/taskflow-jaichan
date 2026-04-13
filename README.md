@@ -66,7 +66,25 @@ The database seeds automatically with a demo user account and pre-populated proj
 - **Email:** `test@example.com`
 - **Password:** `password123`
 
-## 6. API Reference
+## 6. Screenshots
+
+*(Add your screenshots to a `docs/` or `assets/` folder in the repository and link them below!)*
+
+<details>
+<summary>Click to view screenshots</summary>
+
+### Login View
+![Login](./assets/login.png)
+
+### Projects page
+![Projects page](./assets/project.png)
+
+### Kanban page
+![Kanban page](./assets/kanban.png)
+
+</details>
+
+## 7. API Reference
 
 All requests aside from authentication require a JWT payload via the `Authorization: Bearer <token>` header.
 
@@ -85,7 +103,7 @@ All requests aside from authentication require a JWT payload via the `Authorizat
 | `PATCH` | `/tasks/{id}` | Yes | Modifies a task (attributes, status, assignment) |
 | `DELETE` | `/tasks/{id}` | Yes | Removes a task from a project |
 
-## 7. What You'd Do With More Time
+## 8. What You'd Do With More Time
 
 Given extended runway, the following features and adjustments would immediately hit the roadmap:
 - **WebSocket functionality:** For real-time updates pushed to clients seamlessly when task states shift.
