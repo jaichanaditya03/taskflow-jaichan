@@ -38,11 +38,16 @@ git clone https://github.com/jaichanaditya03/taskflow-jaichan.git
 cp .env.example .env
 
 # Build and start the infrastructure
-docker compose up --build
+docker compose up -d --build
 ```
 
 - **Frontend App:** [http://localhost:3000](http://localhost:3000)
 - **Backend API Docs (Swagger):** [http://localhost:8080/docs](http://localhost:8080/docs)
+
+# If you want to stop the application
+```bash
+docker compose down -v
+```
 
 ## 4. Running Migrations
 
